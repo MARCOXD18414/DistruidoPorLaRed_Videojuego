@@ -1,0 +1,26 @@
+# Unity: carpetas que Unity regenera solo
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Bb]uilds/
+/[Bb]uild/
+
+# Editores
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Varios
+build.log
+*.log
+crashlytics-buildid.txt
+.DS_Store
+Thumbs.db
